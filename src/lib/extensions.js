@@ -138,14 +138,6 @@ export default [
         isGitHub: true,
     },
     {
-        name: "Video Sharing",
-        description: "Share your screen or camera to your projects!",
-        code: "pooiod/VideoSharing.js",
-        banner: "pooiod/VideoSharing.svg",
-        creator: "pooiod7",
-        isGitHub: false,
-    },
-    {
         name: "Google Sign-in",
         description: "Let players log in with Google through your own Google client. Gets name, picture, ID and (if you ask) email; shows your privacy policy first.",
         documentation: "Game-Login",
