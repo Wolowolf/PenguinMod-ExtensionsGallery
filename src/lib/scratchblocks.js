@@ -1681,8 +1681,6 @@ scratchblocks.init = () => {
         var overrideCategories = ["motion", "looks", "sound", "variables", "list", "events", "control", "sensing", "operators", "custom", "custom-arg", "extension", "grey", "obsolete"].concat(_toConsumableArray(Object.keys(extensions)), _toConsumableArray(Object.keys(aliasExtensions)));
         var overrideShapes = ["hat", "cap", "stack", "boolean", "reporter", "ring", "cat"];
 
-        // languages that should be displayed right to left
-        var rtlLanguages = ["ar", "ckb", "fa", "he"];
         var inputNumberPat = /%([0-9]+)/;
         var inputPat = /(%[a-zA-Z0-9](?:\.[a-zA-Z0-9]+)?)/;
         var inputPatGlobal = new RegExp(inputPat.source, "g");
@@ -2438,7 +2436,6 @@ scratchblocks.init = () => {
                         _this.children.push(arg);
                     });
                     this.info.language = lang;
-                    this.info.isRTL = rtlLanguages.includes(lang.code);
                     this.info.categoryIsDefault = true;
                 }
             }]);
@@ -2594,7 +2591,6 @@ scratchblocks.init = () => {
                 lang = o.lang;
                 type = o.type;
                 info.language = lang;
-                info.isRTL = rtlLanguages.includes(lang.code);
                 if (type.shape === "ring" ? info.shape === "reporter" : info.shape === "stack") {
                     info.shape = type.shape;
                 }
@@ -4323,22 +4319,6 @@ scratchblocks.init = () => {
                         y += line.height;
                         lines.push(line);
                     };
-                    if (this.info.isRTL) {
-                        var start = 0;
-                        var flip = function flip() {
-                            children = children.slice(0, start).concat(children.slice(start, i).reverse()).concat(children.slice(i));
-                        };
-                        var i;
-                        for (i = 0; i < children.length; i++) {
-                            if (children[i].isScript) {
-                                flip();
-                                start = i + 1;
-                            }
-                        }
-                        if (start < i) {
-                            flip();
-                        }
-                    }
                     var lines = [];
                     for (var _i = 0; _i < children.length; _i++) {
                         var child = children[_i];
@@ -6156,22 +6136,6 @@ scratchblocks.init = () => {
                         y += line.height;
                         lines.push(line);
                     };
-                    if (this.info.isRTL) {
-                        var start = 0;
-                        var flip = function flip() {
-                            children = children.slice(0, start).concat(children.slice(start, i).reverse()).concat(children.slice(i));
-                        };
-                        var i;
-                        for (i = 0; i < children.length; i++) {
-                            if (children[i].isScript) {
-                                flip();
-                                start = i + 1;
-                            }
-                        }
-                        if (start < i) {
-                            flip();
-                        }
-                    }
                     var lines = [];
                     var previousChild;
                     var lastChild;
