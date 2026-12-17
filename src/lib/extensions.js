@@ -148,17 +148,6 @@ export default [
         isGitHub: true,
     },
     {
-        name: "Resolution",
-        description: "Provides utility blocks that simplify the creation of projects with dynamic resolution support.",
-        notes: "Gallery banner by Dillon",
-        code: "DogeisCut/Resolution.js",
-        banner: "DogeisCut/Resolution.svg",
-        documentation: "Resolution",
-        creator: "DogeisCut",
-        isGitHub: true,
-        tags: ["graphics", "utility"],
-    },
-    {
         name: "Cryptography",
         description: "Hash, encrypt and verify values using various algorithms. Actual security not guaranteed",
         code: "gaimerI17/crypto.js",

@@ -22,8 +22,6 @@ import PagePenguinAI from "./PenguinAI.md?raw";
 import BoxedPhysics from "./BoxedPhysics.md?raw";
 
 
-// Resolution
-import Resolution from "./Resolution.md?raw";
 
 // Google Sign-in
 import GameLogin from "./Game-Login.md?raw";
@@ -55,8 +53,6 @@ export default {
     "BoxedPhysics": BoxedPhysics,
 
     
-    // Resolution
-    "Resolution": Resolution,
 
 
 
