@@ -165,13 +165,4 @@ export default [
         creatorAlias: "ElectricFuzzball_PM",
         isGitHub: true,
     },
-    {
-        name: "Spritesheeter",
-        description: "Load and manipulate spritesheets with customizable frames and XML support",
-        code: "MubiLop/spritesheeter.js",
-        banner: "MubiLop/spritesheeter.avif",
-        creator: "cicerorph",
-        creatorAlias: "MubiLop",
-        isGitHub: true,
-    },
 ];
