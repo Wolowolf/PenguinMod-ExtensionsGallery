@@ -110,7 +110,7 @@
             disableMonitor: true,
             opcode: "getAxisOfV3",
             blockType: Scratch.BlockType.REPORTER,
-            text: "get the [axis] axis of [vector]",
+            text: "[axis] axis of [vector]",
             arguments: {
               axis: { type: Scratch.ArgumentType.STRING, menu: "axisMenu" },
               vector: {
@@ -308,7 +308,7 @@
             disableMonitor: true,
             opcode: "getAxisOfV2",
             blockType: Scratch.BlockType.REPORTER,
-            text: "V2: get the [axis] axis of [vector]",
+            text: "V2: [axis] axis of [vector]",
             arguments: {
               axis: { type: Scratch.ArgumentType.STRING, menu: "axisMenu2D" },
               vector: {
@@ -321,7 +321,7 @@
             disableMonitor: true,
             opcode: "project2DFromCam",
             blockType: Scratch.BlockType.REPORTER,
-            text: "get projected [a] to 2D from camera",
+            text: "projected [a] to 2D from camera",
             arguments: {
               a: {
                 type: Scratch.ArgumentType.STRING,
@@ -333,7 +333,7 @@
             disableMonitor: true,
             opcode: "project2DBehindCam",
             blockType: Scratch.BlockType.BOOLEAN,
-            text: "is [a] behind camera?",
+            text: "[a] behind camera",
             arguments: {
               a: {
                 type: Scratch.ArgumentType.STRING,
@@ -345,7 +345,7 @@
             disableMonitor: true,
             opcode: "project2DFromPos",
             blockType: Scratch.BlockType.REPORTER,
-            text: "get projected [a] to 2D from [b] yaw:[yaw] pitch:[pitch] roll:[roll]",
+            text: "projected [a] to 2D from [b] yaw:[yaw] pitch:[pitch] roll:[roll]",
             arguments: {
               a: {
                 type: Scratch.ArgumentType.STRING,
@@ -554,7 +554,7 @@
             disableMonitor: false,
             opcode: "cam3DgetPosition",
             blockType: Scratch.BlockType.REPORTER,
-            text: "get camera position",
+            text: "camera position",
             arguments: {},
           },
 
@@ -597,7 +597,7 @@
             disableMonitor: false,
             opcode: "cam3DgetRotation",
             blockType: Scratch.BlockType.REPORTER,
-            text: "get camera rotation",
+            text: "camera rotation",
             arguments: {},
           },
           {

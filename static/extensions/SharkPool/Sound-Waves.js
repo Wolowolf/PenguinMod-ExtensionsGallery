@@ -188,7 +188,7 @@
           {
             opcode: "isPlaying",
             blockType: Scratch.BlockType.BOOLEAN,
-            text: "is ID [ID] playing?",
+            text: "ID [ID] playing",
             arguments: {
               ID: {
                 type: Scratch.ArgumentType.STRING,

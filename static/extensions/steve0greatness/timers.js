@@ -312,7 +312,7 @@ class SteveZeroGreatnessExtraTimersExt {
         {
           opcode: "is_paused",
           blockType: Scratch.BlockType.BOOLEAN,
-          text: Scratch.translate("is [TIMER] paused?"),
+          text: Scratch.translate("[TIMER] paused"),
           disableMonitor: true,
           arguments: {
             TIMER: {

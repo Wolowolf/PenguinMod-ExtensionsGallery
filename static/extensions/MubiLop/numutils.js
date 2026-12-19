@@ -287,7 +287,7 @@
           {
             opcode: 'isInteger',
             blockType: BlockType.BOOLEAN,
-            text: 'is [NUMBER] an integer?',
+            text: 'is [NUMBER] an integer',
             arguments: {
               NUMBER: {
                 type: ArgumentType.NUMBER,
@@ -298,7 +298,7 @@
           {
             opcode: 'isFinite',
             blockType: BlockType.BOOLEAN,
-            text: 'is [NUMBER] finite?',
+            text: '[NUMBER] finite',
             arguments: {
               NUMBER: {
                 type: ArgumentType.NUMBER,

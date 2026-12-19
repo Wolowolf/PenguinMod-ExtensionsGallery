@@ -76,7 +76,7 @@ class MIDI {
                 { opcode: "currentPadVelocity", blockType: Scratch.BlockType.REPORTER, text: "current pad velocity" },
 
                 { opcode: "currentInstrument", blockType: Scratch.BlockType.REPORTER, text: "current instrument number" },
-                { opcode: "isDrumInstrument", blockType: Scratch.BlockType.BOOLEAN, text: "is drum instrument?" },
+                { opcode: "isDrumInstrument", blockType: Scratch.BlockType.BOOLEAN, text: "is drum instrument" },
 
                 { opcode: "notesPressed", blockType: Scratch.BlockType.REPORTER, text: "notes currently pressed" },
                 { opcode: "notesByChannel", blockType: Scratch.BlockType.REPORTER, text: "notes by channel" },

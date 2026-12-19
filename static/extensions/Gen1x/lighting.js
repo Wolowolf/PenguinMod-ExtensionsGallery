@@ -2069,7 +2069,7 @@ self.onmessage = ({ data: msg }) => {
                     {
                         opcode: 'glSupported',
                         blockType: Scratch.BlockType.BOOLEAN,
-                        text: 'browser supports lighting engine?'
+                        text: 'browser supports lighting engine'
                     },
                     {
                         opcode: 'renderMode',
@@ -2105,7 +2105,7 @@ self.onmessage = ({ data: msg }) => {
                     {
                         opcode: 'isSpriteExcluded',
                         blockType: Scratch.BlockType.BOOLEAN,
-                        text: 'is [SPRITE] excluded from lighting?',
+                        text: '[SPRITE] excluded from lighting',
                         arguments: {
                             SPRITE: {
                                 type: Scratch.ArgumentType.STRING,
@@ -2116,7 +2116,7 @@ self.onmessage = ({ data: msg }) => {
                     {
                         opcode: 'spriteTouchingLightSensitivity',
                         blockType: Scratch.BlockType.BOOLEAN,
-                        text: '[SPRITE] touching light [LIGHT] sensitivity [SENSITIVITY]%?',
+                        text: '[SPRITE] touching light [LIGHT] sensitivity [SENSITIVITY]%',
                         arguments: {
                             SPRITE: {
                                 type: Scratch.ArgumentType.STRING,
@@ -2460,7 +2460,7 @@ self.onmessage = ({ data: msg }) => {
                     {
                         opcode: 'lightExists',
                         blockType: Scratch.BlockType.BOOLEAN,
-                        text: 'light [ID] exists?',
+                        text: 'light [ID] exists',
                         arguments: {
                             ID: {
                                 type: Scratch.ArgumentType.STRING,
@@ -2654,7 +2654,7 @@ self.onmessage = ({ data: msg }) => {
                         opcode: 'settingGet',
                         blockType: Scratch.BlockType.REPORTER,
                         hideFromPalette: false,
-                        text: 'get setting [SETTING]',
+                        text: 'setting [SETTING]',
                         arguments: {
                             SETTING: {
                                 type: Scratch.ArgumentType.STRING,

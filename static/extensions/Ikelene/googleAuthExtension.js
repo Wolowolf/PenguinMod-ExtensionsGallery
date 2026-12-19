@@ -172,7 +172,7 @@
                     {
                         opcode: 'isLoggedIn',
                         blockType: Scratch.BlockType.BOOLEAN,
-                        text: 'logged in?',
+                        text: 'logged in',
                     },
                     {
                         opcode: 'getUser',

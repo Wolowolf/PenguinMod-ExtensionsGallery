@@ -20,7 +20,7 @@
           {
             opcode: 'canUse',
             blockType: Scratch.BlockType.BOOLEAN,
-            text: 'Can use dictation',
+            text: 'can use dictation',
           },
           {
             opcode: 'WaitAndrecognizeSpeech',
@@ -30,7 +30,7 @@
           {
             opcode: 'getRecognizedSpeech',
             blockType: Scratch.BlockType.REPORTER,
-            text: 'Last recognized speech',
+            text: 'last recognized speech',
           },
           {
             opcode: 'GetSpeech',
